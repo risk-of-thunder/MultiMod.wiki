@@ -5,8 +5,8 @@
 
 ## AsmDef settings:
 
-Auto Referenced: **true** - makes unity build the assembly
-Override References: **true** - allows you to specify pre-compiled assembly references
+- Auto Referenced: **true** - makes unity build the assembly
+- Override References: **true** - allows you to specify pre-compiled assembly references
 
 Assembly References:
 - MultiMod.Interface
